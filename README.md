@@ -28,7 +28,7 @@ An interactive, modular Information Retrieval (IR) application built using Pytho
 .
 ├── app.py              # Main Streamlit application and core IR logic
 ├── requirements.txt    # Required external Python libraries
-├── sample_docs/        # Directory containing sample corpus files (.txt)
+├── sample_docs/        # Directory containing sample corpus files (.txt, .pdf, .docx, .xlsx, ....)
 └── README.md           # Project setup and documentation
 ```
 
