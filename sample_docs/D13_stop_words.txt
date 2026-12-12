@@ -1,0 +1,3 @@
+Stop Word Removal
+
+Stop words are extremely common words such as the, of, and and that carry little meaning for retrieval. Removing them shrinks the index and speeds up query processing. However, removal can damage phrase queries and titles, for example to be or not to be, so some modern systems keep stop words and rely on compression instead.

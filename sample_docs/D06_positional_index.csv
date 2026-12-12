@@ -1,0 +1,2 @@
+Title,Body
+Positional Index,"A positional index stores, for each term and each document, the exact positions where the term occurs. With positions the system can answer phrase queries such as machine learning models by checking that the terms occur at consecutive positions. The positional index is larger than a plain inverted index, but it answers phrase queries and proximity queries accurately."

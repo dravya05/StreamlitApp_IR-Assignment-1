@@ -1,0 +1,3 @@
+Supervised Learning
+
+Supervised learning trains a model on labeled examples so that it can predict labels for unseen data. Classification predicts discrete categories while regression predicts continuous values. The quality of the training data matters as much as the algorithm. A machine learning model that is trained on biased labels will reproduce those biases when deployed.

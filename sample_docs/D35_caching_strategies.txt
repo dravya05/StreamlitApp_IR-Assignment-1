@@ -1,0 +1,3 @@
+Caching Strategies
+
+Caching keeps frequently requested results in fast memory. A least-recently-used policy evicts the entry that has not been accessed for the longest time. Search engines cache popular query results and frequently accessed postings lists, which reduces latency considerably. Cache invalidation is difficult when the index is updated continuously.

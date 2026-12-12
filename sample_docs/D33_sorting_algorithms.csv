@@ -1,0 +1,2 @@
+Title,Body
+Sorting Algorithms,"Sorting algorithms arrange records in order. Merge sort and quicksort take n log n time on average, while radix sort exploits the structure of keys. External merge sort handles data larger than memory by sorting blocks and merging them. Index construction depends on sorting term-document pairs efficiently."

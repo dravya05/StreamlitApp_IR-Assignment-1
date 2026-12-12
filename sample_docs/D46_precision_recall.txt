@@ -1,0 +1,3 @@
+Precision and Recall
+
+Precision is the fraction of retrieved documents that are relevant, and recall is the fraction of relevant documents that are retrieved. The two measures trade off against each other: retrieving more documents raises recall but usually lowers precision. The F-measure combines them in a single number using the harmonic mean.

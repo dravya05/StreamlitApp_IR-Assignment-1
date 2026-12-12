@@ -1,0 +1,3 @@
+Tokenization
+
+Tokenization splits a stream of characters into tokens. Simple whitespace splitting fails for hyphenated words, abbreviations, numbers and punctuation. Should state-of-the-art be one token or four? Should the apostrophe in don't split the word? Retrieval systems must apply the same tokenization rules to documents and queries, otherwise matching terms will never be found.

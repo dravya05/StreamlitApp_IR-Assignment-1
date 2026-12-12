@@ -1,0 +1,3 @@
+Test Collections
+
+A test collection contains documents, a set of queries and relevance judgements. Pooling gathers the top results of several systems and asks assessors to judge them. Reusable collections such as TREC allow researchers to compare retrieval systems fairly. The judgements are incomplete, so unjudged documents are usually treated as non-relevant.

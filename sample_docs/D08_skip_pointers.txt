@@ -1,0 +1,3 @@
+Skip Pointers
+
+Skip pointers speed up the intersection of long postings lists. A pointer placed every square-root-of-length entries lets the merge algorithm jump over documents that cannot match. The technique helps AND queries on large collections, although the extra pointers increase the size of the index and complicate updates to the postings.

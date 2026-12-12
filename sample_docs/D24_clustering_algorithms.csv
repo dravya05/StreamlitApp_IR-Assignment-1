@@ -1,0 +1,2 @@
+Title,Body
+Clustering Algorithms,"Clustering algorithms such as k-means and hierarchical clustering group documents so that members of a cluster are similar to each other. Clustering can improve search by retrieving whole clusters, and it helps users browse large collections. Choosing the number of clusters and the distance measure strongly influences the resulting groups."

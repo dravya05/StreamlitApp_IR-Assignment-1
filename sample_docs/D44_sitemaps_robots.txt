@@ -1,0 +1,3 @@
+Sitemaps and Robots
+
+A sitemap lists the URLs of a site so that crawlers can discover pages that are not linked from elsewhere. The robots.txt file tells crawlers which parts of the site they may not visit. Webmasters use these files to control how their pages are crawled and indexed by search engines.

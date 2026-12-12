@@ -1,0 +1,3 @@
+Language Identification
+
+Language identification determines the language of a document before tokenization and stemming are chosen. Character n-gram profiles work well even for short texts. A multilingual search engine must apply the right stop word list and stemmer to each document, otherwise tokens from different languages are normalized incorrectly.

@@ -1,0 +1,3 @@
+TF-IDF Weighting
+
+TF-IDF multiplies the term frequency of a word in a document by the inverse document frequency of the word in the collection. Frequent terms in one document receive high weight, while terms occurring in almost every document, such as common function words, are penalised. Logarithmic scaling of term frequency prevents long documents from dominating. TF-IDF remains a strong baseline for ranked retrieval.

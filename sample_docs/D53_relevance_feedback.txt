@@ -1,0 +1,3 @@
+Relevance Feedback
+
+Relevance feedback lets users mark retrieved documents as relevant or non-relevant, and the system modifies the query accordingly. The Rocchio algorithm moves the query vector towards relevant documents and away from non-relevant ones. Pseudo relevance feedback assumes the top-ranked documents are relevant and expands the query automatically.

@@ -1,0 +1,2 @@
+Title,Body
+Bias and Fairness in Search,"Search and ranking systems can reflect and amplify social bias present in documents, queries and click data. Unfair rankings may under-represent some groups or reinforce stereotypes. Auditing the results, diversifying rankings and carefully curating training data are ways to improve fairness, though no single metric captures every notion of fairness."

@@ -1,0 +1,2 @@
+Title,Body
+Recommender Systems,"Recommender systems suggest items that a user may like. Collaborative filtering uses the behaviour of similar users, while content-based methods compare item descriptions with a user profile. Hybrid systems combine both. Unlike search, recommendation does not need an explicit query, but it uses similar vector representations and nearest neighbour retrieval."

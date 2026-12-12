@@ -1,0 +1,3 @@
+B-Tree
+
+A B-tree is a balanced search tree in which every node can store many keys and have many children. Because the height stays small, a lookup touches few nodes, which is ideal for disk-based storage. Databases and file systems use B-trees to index records. Search inside a node is a short scan or a binary search over its sorted keys.

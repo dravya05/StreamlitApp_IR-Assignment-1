@@ -1,0 +1,3 @@
+Inverted Index
+
+An inverted index maps every term in the collection to the list of documents that contain it. Building the index requires tokenizing each document, normalizing the tokens and sorting the term-document pairs. Search engines use the inverted index because looking up a term is far cheaper than scanning every document. Each postings list can also store term frequencies and positions. Information retrieval systems rely on this structure for fast query processing.

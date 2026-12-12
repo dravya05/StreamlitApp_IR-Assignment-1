@@ -1,0 +1,3 @@
+Relational Databases
+
+Relational databases organise data in tables of rows and columns and are queried with SQL. Transactions guarantee atomicity, consistency, isolation and durability. Indexes, usually B-trees, speed up selection and join operations. Relational systems are excellent for structured records but weaker for ranking free-text documents.

@@ -1,0 +1,3 @@
+Decision Trees
+
+A decision tree classifies examples by asking a sequence of questions about their features. Each internal node tests one feature and each leaf holds a prediction. Trees are easy to interpret and handle mixed data types, but a single deep tree often overfits. Random forests combine many trees to improve accuracy and stability.

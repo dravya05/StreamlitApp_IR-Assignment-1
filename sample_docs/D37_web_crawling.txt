@@ -1,0 +1,3 @@
+Web Crawling
+
+A web crawler downloads pages by following hyperlinks from a set of seed URLs. Polite crawlers respect robots.txt and limit the request rate to each host. The crawler must detect duplicate pages, handle dynamic content and prioritise important pages. Crawling the web is the first stage of any search engine.

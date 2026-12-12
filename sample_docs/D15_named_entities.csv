@@ -1,0 +1,2 @@
+Title,Body
+Named Entity Recognition,"Named entity recognition locates people, organisations, places and dates in text. Entity tagging helps search engines answer questions and build knowledge graphs. Rule-based taggers use gazetteers and patterns, while modern taggers use neural sequence models. Recognised entities can be indexed as additional fields to support structured queries."
