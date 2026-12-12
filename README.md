@@ -52,4 +52,8 @@ The app downloads the NLTK data it needs when it runs, so an internet connection
 streamlit run app.py --server.port 8501 --server.address 0.0.0.0 --server.headless true
 ```
 
-Then run ./cloudflared tunnel --url http://localhost:8501 in another terminal & open the quick tunnel link in your browser and upload any file from `sample_docs/`.
+Then run 
+```bash
+./cloudflared tunnel --url http://localhost:8501
+```
+in another terminal & open the quick tunnel link in your browser and upload any file from `sample_docs/`.
